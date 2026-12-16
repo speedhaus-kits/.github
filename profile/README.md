@@ -1,4 +1,4 @@
-<p align="center"><img src="profile/assets/org_banner.png" alt="SPEEDhaus AI shop kits" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/speedhaus-kits/.github/main/profile/assets/org_banner.png" alt="SPEEDhaus AI shop kits" width="100%"></p>
 
 # SPEEDhaus AI shop kits
 
