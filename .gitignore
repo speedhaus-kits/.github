@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets: never commit credentials
+.env
+.env.*
+*.env
+secrets*
+*.pem
+*.key
+
+# Kit data written while running (may hold customer phone numbers or messages)
+data/
+configs/
+audit_data/
+draft_log.csv
+weekly_check.md
+outbox.jsonl
+leads.jsonl
+optout.jsonl
+
+# OS
+.DS_Store
+Thumbs.db
