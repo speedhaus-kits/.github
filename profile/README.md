@@ -47,10 +47,10 @@ The Lead Catcher and the visibility kit run from the command line with Python 3.
 You do. Each kit runs on your own computer or server and your own accounts. Lead Catcher logs can contain customer phone numbers and texts, so keep them only as long as you need and delete them on a schedule.
 
 ### How long can I use a kit?
-You can use a kit only while your sponsorship is active. When your sponsorship ends, your right to use the kit ends, but reports and drafts you already made with it are yours to keep.
+After your subscription ends, you may keep using the version you already downloaded inside your own business, with no updates or support, and you still may not share it. Reports and drafts you already made with it are yours to keep.
 
 ### Can I share a kit with other shops?
-No. The kits are licensed for the sponsoring business only. See the `LICENSE` file in each kit.
+No. The kits are licensed for the buying business only. See the `LICENSE` file in each kit.
 
 ## Contact
 Questions? Call 1-888-MAX-EURO.
